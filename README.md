@@ -28,3 +28,7 @@ Hardware validation, automated testing, instrumentation, signal acquisition, fir
 - [embedded_stuff](https://github.com/ardave/embedded_stuff) — upstream reference only; its code and license remain with the original project.
 
 > Source note: this repository currently contains the project summary only; the original project implementation source has not been uploaded here. The linked repository is maintained upstream, and its source, history, README, and license remain attributed to its original maintainers.
+
+## Source tree and provenance
+
+The `upstream-source/` directory contains the source files collected for this project entry. These files originate from the upstream projects linked above; their original license and attribution files are retained. This repository is a curated collection and does not claim authorship of those upstream implementations.
